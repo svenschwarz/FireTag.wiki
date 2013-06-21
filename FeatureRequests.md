@@ -5,3 +5,8 @@
 wenn viele replys eintreffen spoilen die mir die Vorschläge
  * Lösungsvorschlag: bis auf weiteres einfach alle Konzepte im Thread einsammeln und vorschlagen. ist für die aktuellen Use Cases (wenig Annotationen, Annotation aufwändig, daher hat die einzelne eine Aussagekraft, also wiederverwenden) eher geeignet als ein overflow an vorschlägen. Wenn das mal unser Problem wird, köönnen wir das separat angehen.
  * Weiteres Bsp: Reply zu einer E-mail -> da sollte bei inferred Concepts dann auch mind. die Konzepte der Vorgängermail kommen, mit obigem Lösungsvorschlag passt das.
+
+* Option in Filter: do not show finished Tasks
+
+* email2task
+ * easily create a task from an email: one click (one button): take the email's subject (without Re etc.) as label, the body as wikiText; create the task & annotate the email as usual
