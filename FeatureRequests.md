@@ -1,5 +1,5 @@
 **Heiko**:
-> * Inferred concepts: einfach auflisten aller Annotationen des Threads
+> Inferred concepts: einfach auflisten aller Annotationen des Threads
   * aktuell: Inferred concepts schlägt concepts vor, wenn sie in allen anderen emails des Threads vorkommen
  * ursprüngliche Idee: in einem Thread können unterschiedliche Themen auftauchen, daher sollten nicht alle Themen vorgeschlagen werden, wenn sie (nur einmal) irgendwo im Thread vorkommen.
  * Nachteil: in einen Thread reinspringen und annotieren hilft nicht viel, die anderen emails müssen da manuell auf den stand gebracht werden. Selbst ein Reply, erhält nicht die Konzeptvorschläge des Vorgängers (bspw. Tasks)
@@ -14,7 +14,7 @@ Das zweite Beispiel macht aber durchaus Sinn.
 ***
 
 **Heiko**:
-> * Option in Filter: do not show finished Tasks
+> Option in Filter: do not show finished Tasks
 
 ***
 
@@ -28,4 +28,9 @@ Das zweite Beispiel macht aber durchaus Sinn.
 ***
 
 **Heiko**:
-> * FireTag Icon in Add-on missing
+> FireTag Icon in Add-on missing
+
+**Andreas**:
+> Es gibt ein Icon? Dann bitte her damit!
+
+***
