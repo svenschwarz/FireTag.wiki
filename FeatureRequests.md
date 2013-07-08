@@ -10,3 +10,5 @@ wenn viele replys eintreffen spoilen die mir die Vorschläge
 
 * email2task
  * easily create a task from an email: one click (one button): take the email's subject (without Re etc.) as label, the body as wikiText; create the task & annotate the email as usual
+
+* FireTag Icon in Add-on missing
