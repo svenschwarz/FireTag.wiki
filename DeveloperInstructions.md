@@ -2,7 +2,8 @@
 
 ## General:
 
-* Work on branches, merge when you're finished!
+* Work on branches, merge when you're finished.
+ * **Do not merge unfinished feature branches!** If you do, God will have to rebase and everyone will have to suffer!
  1. Create a branch: `git branch BRANCHNAME`.
  2. Checkout a branch: `git checkout BRANCHNAME`.
  3. Do your work.
