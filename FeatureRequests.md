@@ -11,6 +11,9 @@ wenn viele replys eintreffen spoilen die mir die Vorschläge
 > Das aktuelle Verhalten wurde explizit so von Sven definiert, der Lösungsvorschlag war eine Alternative, die jedoch verworfen wurde.
 Das zweite Beispiel macht aber durchaus Sinn.
 **Heiko**:Prima. Wir lernen auch dazu :-). Also, wenn Zeit bitte obiges Verhalten einbauen. Danke!
+
+**Sven**:
+> Besser: Eine Methode im Pimo-Server, die das richtig macht. Die Logik würde ich aus dem Client eher raus holen wollen.
 ***
 
 **Heiko**:
