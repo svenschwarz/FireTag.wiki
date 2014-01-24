@@ -10,7 +10,7 @@ wenn viele replys eintreffen spoilen die mir die Vorschläge
 **Andreas**:
 > Das aktuelle Verhalten wurde explizit so von Sven definiert, der Lösungsvorschlag war eine Alternative, die jedoch verworfen wurde.
 Das zweite Beispiel macht aber durchaus Sinn.
-
+**Heiko**:Prima. Wir lernen auch dazu :-). Also, wenn Zeit bitte obiges Verhalten einbauen. Danke!
 ***
 
 **Heiko**:
@@ -24,6 +24,8 @@ Das zweite Beispiel macht aber durchaus Sinn.
 
 **Andreas**:
 >Ich weiß nicht, ob das in die Zuständigkeit von FireTag fällt.
+**Heiko**:
+>Dafür müssen wir eine API-Funktion zur Verfügung stellen. Man bräuchte nur den Button.
 
 ***
 
