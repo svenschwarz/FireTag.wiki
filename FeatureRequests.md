@@ -35,4 +35,9 @@ Das zweite Beispiel macht aber durchaus Sinn.
 **Andreas**:
 > Es gibt ein Icon? Dann bitte her damit!
 
+**Sven**:
+> 1. Einfache Möglichkeit, FireTag auf "off" (private) zu stellen, d.h. keine Kommunikation mit PIMO und natürlich auch keine Vorschläge und auch keine Annotationen! Im Falle von Offline, dies auch deutlich(!!!) sichtbar machen, z.b. durch einen dunkelgrauen Hintergrund der Sidebar. Der User soll nicht AUS VERSEHEN, die Sidebar ausgeschaltet haben/lassen.
+> 2. Außerdem: Wann immer die Sidebar NICHT SICHTBAR ist, soll auch die Kommunikation mit der PIMO verhindert werden. Das macht das Privacy-Handling deutlich und einfacher.
+> 3. Button in Sidebar zum Aufrufen der Options (statt aufwendig über Add-ons/extensions/FireTag/Einstellungen gehen zu müssen)
+
 ***
