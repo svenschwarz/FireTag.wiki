@@ -41,5 +41,6 @@ Das zweite Beispiel macht aber durchaus Sinn.
 
 **Sven**:
 > Für die Suggestions AUCH DAS SUBJECT (und den Body) zum Pimo Server schicken.
+> Den Sender und die Recipients in der Sidebar anzeigen (diejenigen, die in der Pimo bekannt sind).
 
 ***
