@@ -38,3 +38,8 @@ Das zweite Beispiel macht aber durchaus Sinn.
 > 3. Button in Sidebar zum Aufrufen der Options (statt aufwendig über Add-ons/extensions/FireTag/Einstellungen gehen zu müssen)
 
 ***
+
+**Sven**:
+> Für die Suggestions AUCH DAS SUBJECT (und den Body) zum Pimo Server schicken.
+
+***
