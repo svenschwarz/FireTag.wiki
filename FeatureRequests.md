@@ -3,8 +3,8 @@
 > 2. Außerdem: Wann immer die Sidebar NICHT SICHTBAR ist, soll auch die Kommunikation mit der PIMO verhindert werden. Das macht das Privacy-Handling deutlich und einfacher.
 > 3. Button in Sidebar zum Aufrufen der Options (statt aufwendig über Add-ons/extensions/FireTag/Einstellungen gehen zu müssen)
 
-Main-Windows: fertig
-Tb-Compose-Window: in Arbeit
+* Main-Windows : fertig
+* Tb-Compose-Window: in Arbeit
 
 ***
 
