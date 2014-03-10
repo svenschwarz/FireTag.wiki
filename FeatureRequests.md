@@ -3,6 +3,9 @@
 > 2. Außerdem: Wann immer die Sidebar NICHT SICHTBAR ist, soll auch die Kommunikation mit der PIMO verhindert werden. Das macht das Privacy-Handling deutlich und einfacher.
 > 3. Button in Sidebar zum Aufrufen der Options (statt aufwendig über Add-ons/extensions/FireTag/Einstellungen gehen zu müssen)
 
+Main-Windows: fertig
+Tb-Compose-Window: in Arbeit
+
 ***
 
 **Heiko**:
@@ -12,12 +15,16 @@
 Ist bereits implementiert.
 > Den Sender und die Recipients in der Sidebar anzeigen (diejenigen, die in der Pimo bekannt sind).
 
+Warten auf API-Methode...
+
 ***
 
 **Heiko**:
 > teilweise Schwierigkeiten mit message-ids (Prozentzeichen in der message-id). 
 > Beispiel: Message-ID: <CF2CEECC.8FBA%jorgen.nilsson@ltu.se>
 > Die Email wird versucht, zu Annotieren, das Rebirth klappt dabei nur halb (Thing wird erzeugt, aber keine GroundingOccurrence), und firetag zeigt nach der Annotation auch nix an. --> Zum Reproduzieren: Emails von Jörgen (Heiko fragen).
+
+Server-Problem, Sven weiß Bescheid.
 
 ***
 
@@ -29,10 +36,14 @@ Ist bereits implementiert.
  * ursprüngliche Idee: in einem Thread können unterschiedliche Themen auftauchen, daher sollten nicht alle Themen vorgeschlagen werden, wenn sie (nur einmal) irgendwo im Thread vorkommen.
  * Nachteil: in einen Thread reinspringen und annotieren hilft nicht viel, die anderen emails müssen da manuell auf den stand gebracht werden. Selbst ein Reply, erhält nicht die Konzeptvorschläge des Vorgängers (bspw. Tasks) wenn viele replys eintreffen spoilen die mir die Vorschläge
 
+Warten auf API-Methode...
+
 ***
 
 **Heiko**:
 > Option in Filter: do not show finished Tasks
+
+Warten auf API-Methide...
 
 ***
 
@@ -44,6 +55,8 @@ Ist bereits implementiert.
 >Ich weiß nicht, ob das in die Zuständigkeit von FireTag fällt.
 **Heiko**:
 >Dafür müssen wir eine API-Funktion zur Verfügung stellen. Man bräuchte nur den Button.
+
+Warten auf API-Methode...
 
 ***
 
