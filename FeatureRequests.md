@@ -3,8 +3,8 @@
 > 2. Außerdem: Wann immer die Sidebar NICHT SICHTBAR ist, soll auch die Kommunikation mit der PIMO verhindert werden. Das macht das Privacy-Handling deutlich und einfacher.
 > 3. Button in Sidebar zum Aufrufen der Options (statt aufwendig über Add-ons/extensions/FireTag/Einstellungen gehen zu müssen)
 
-* Main-Windows : fertig
-* Tb-Compose-Window: in Arbeit
+* Main-Windows : fixed in https://github.com/wagnerand/FireTag/commit/1b1086d974b66e7a3d17f2ba172449f2b7c7f66e
+* Tb-Compose-Window: fixed in https://github.com/wagnerand/FireTag/commit/9ac0651da8e5b561454a524c8c1625f81081c665
 
 ***
 
@@ -57,6 +57,4 @@ Warten auf API-Methide...
 >Dafür müssen wir eine API-Funktion zur Verfügung stellen. Man bräuchte nur den Button.
 
 Warten auf API-Methode...
-
-***
 
