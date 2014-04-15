@@ -37,7 +37,7 @@ Server-Problem, Sven weiß Bescheid.
  * Nachteil: in einen Thread reinspringen und annotieren hilft nicht viel, die anderen emails müssen da manuell auf den stand gebracht werden. Selbst ein Reply, erhält nicht die Konzeptvorschläge des Vorgängers (bspw. Tasks) wenn viele replys eintreffen spoilen die mir die Vorschläge
 
 Warten auf API-Methode...
-
+ * btw.: dann auch gerade im Compose-Window das Inferred-Concepts überprüfen für den Fall eines Reply auf eine bereits annotierte E-Mail: dann sollte dort auch die annotierten Konzepte der Vorgängermail/Threads als Inferred Concepts auftauchen. Tut es z.Z.nicht.
 ***
 
 **Heiko**:
